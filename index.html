@@ -9,7 +9,7 @@ body{background:#f5efe7;color:#55483e}
 .brand h1{color:#648b69;font-size:32px;letter-spacing:-1px}
 .logo{background:linear-gradient(145deg,#b9d9c0,#6f9b78);box-shadow:inset 0 3px 5px #ffffffaa,0 5px 0 #52785b}
 .soft{color:#55785b;box-shadow:0 4px 0 #e6dfd4}
-.scene{height:clamp(430px,66vh,780px);min-height:430px;aspect-ratio:3/2;border-radius:34px;background:#b8dce6 url('nubi-bosque-03.png') center center/cover no-repeat;box-shadow:0 8px 0 #d9d0c2,inset 0 0 0 5px #fffaf0;overflow:hidden}
+.scene{height:clamp(430px,66vh,780px);min-height:430px;aspect-ratio:3/2;border-radius:34px;background:#b8dce6 url('nubi-bosque-limpio.png') center center/cover no-repeat;box-shadow:0 8px 0 #d9d0c2,inset 0 0 0 5px #fffaf0;overflow:hidden}
 .scene>.sun,.scene>.cloud,.scene>.hill,.scene>.ground,.scene>.water,.scene>.path,.scene>.tree{display:none!important}
 .sign{top:15px;left:50%;background:#fff9e9e8;border:2px solid #fff;box-shadow:0 4px 12px #4c614c33;border-radius:22px;padding:10px 18px;color:#557253;font-size:clamp(13px,1.8vw,19px);backdrop-filter:blur(6px)}
 .item{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:50%!important;min-width:0;min-height:0;padding:0;z-index:6;opacity:.01;color:transparent!important}
@@ -31,11 +31,11 @@ body{background:#f5efe7;color:#55483e}
 @media(orientation:landscape) and (max-height:560px){.scene{height:75vh;min-height:300px}}
 
 
-/* NUBI 0.5: personajes independientes y animables */
+/* NUBI 0.5.1: personajes independientes, quietos hasta el toque */
 .character-sprite{position:absolute;z-index:5;object-fit:contain;pointer-events:none;user-select:none;filter:drop-shadow(0 8px 7px #354b3530);transform-origin:50% 88%;}
-.sprite-beto{left:5%;bottom:4%;width:38%;height:66%;animation:beto-idle 3.8s ease-in-out infinite;}
-.sprite-lila{left:63%;bottom:4%;width:31%;height:49%;animation:lila-idle 4.2s ease-in-out infinite;}
-.sprite-tito{left:35%;bottom:3%;width:30%;height:43%;animation:tito-idle 3.2s ease-in-out infinite;}
+.sprite-beto{left:5%;bottom:4%;width:38%;height:66%;animation:none;}
+.sprite-lila{left:63%;bottom:4%;width:31%;height:49%;animation:none;}
+.sprite-tito{left:35%;bottom:3%;width:30%;height:43%;animation:none;}
 @keyframes beto-idle{0%,88%,100%{transform:translateY(0) rotate(0)}92%{transform:translateY(-12px) rotate(-4deg)}96%{transform:translateY(0) rotate(3deg)}}
 @keyframes lila-idle{0%,100%{transform:rotate(0)}50%{transform:rotate(2deg) translateY(-4px)}}
 @keyframes tito-idle{0%,82%,100%{transform:translateY(0) scaleY(1)}88%{transform:translateY(-15px) scaleY(1.04)}94%{transform:translateY(0) scaleY(.97)}}
